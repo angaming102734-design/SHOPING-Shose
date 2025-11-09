@@ -1,0 +1,141 @@
+nav {
+    background-color: rgba(12, 61, 223, 0.767);
+    width: 1325px;
+    height: 90px;
+    border-radius: 10px;
+    display: flex;
+}
+
+.m8{
+    height: 70px;
+    width: 100px;
+    margin-top: 10px;
+    margin-left: 20px;
+    margin-bottom: 30px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+/**shop-section **/
+.shop-section{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 20px;
+    background-color: #7D7D7D;
+    height: 530px;
+}
+
+.box {
+    margin-top: 20px;
+    border: 2px solid black;
+    height: 450px;
+    width: 25%;
+    background-color: white;
+    display: flex;
+}
+
+.b6 {
+    height: 300px;
+    width: 550px;
+    margin-left: 80px;
+    margin-top: 10px;
+}
+
+.b2 {
+    width: 550px;
+    height: 300px;
+    margin-top: 10px;
+    margin-left: 0px;
+}
+
+/** serach **/
+.nav-serach{
+    margin-top: 30px;
+    margin-left: 30px;
+    border:none;
+}
+
+.l0{
+    height: 30px;
+    width: 650px;
+    border-bottom-right-radius:8px;
+    border-top-right-radius:8px;
+    cursor: pointer;
+    color: aqua;
+}
+
+.j7{
+    cursor: pointer;
+    border-bottom-left-radius: 9px;
+    border-top-left-radius: 9px;
+    height: 30px;
+    width: 40px;
+    color: blue;
+    background-color: black;
+    margin-left: 40px;
+}
+
+h2{
+    color: rgb(56, 233, 174);
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.img{
+    margin-left: 70px;
+    margin-top: 90px;
+    width: 150px;
+    cursor: pointer;
+    margin-right: 60px;
+}
+
+.k3{
+    margin-left: 50px;
+    margin-top: 50px;
+    cursor: pointer;
+    background-color: cornflowerblue;
+    color: blue;
+    width: 80px;
+    height: 30px;
+    border-radius: 8;
+}
+
+.bor:hover{
+    cursor: pointer;
+    background-color: black;
+    transition: none;
+    border: 8px;
+}
+
+.shose{
+    margin-right: 40px;
+    margin-top: 80px;
+}
+
+
+.k4{
+    margin-top: 80px;
+    cursor: pointer;
+    background-color: cornflowerblue;
+    color: blue;
+    width: 80px;
+    height: 30px;
+    border-radius: 8;
+}
+
+.n88{
+       color: rgb(22, 22, 211);
+       display: flex;
+       margin-left: 40px;
+       margin-bottom: 20px;
+}
+
+.boys-shose{
+     margin-top: 150px;
+    margin-right: 80px;
+}
+
+.c5{
+    color: blue;
+    font-size: ;
+}
